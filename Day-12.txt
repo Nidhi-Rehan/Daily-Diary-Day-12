@@ -1,0 +1,78 @@
+ Date: 24th July 2025
+📘 Topic: CSS Styling, Pseudo-classes, and Hover Effects
+⏰ Duration: 1 Hour
+
+⸻
+
+✅ What I Learned Today:
+
+📌 Advanced CSS Styling:
+	•	Learned how to style links, buttons, and interactive elements for a better user experience.
+	•	Applied pseudo-classes like :hover, :active, :focus, and :visited.
+
+📌 Common Styling Techniques Practiced:
+	•	Changing background color, text color, and borders on hover.
+	•	Adding smooth transitions with transition: all 0.3s ease;
+	•	Styling buttons to look more interactive and modern.
+
+What I Practiced:
+	•	Styled navigation links with hover effects.
+	•	Created custom-styled buttons with hover animations.
+	•	Used :hover to change element colors and size on interaction.
+
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Hover Effects</title>
+  <style>
+    body {
+      font-family: Arial;
+      text-align: center;
+      padding: 50px;
+    }
+
+    a {
+      text-decoration: none;
+      color: #333;
+      margin: 10px;
+      font-size: 18px;
+    }
+
+    a:hover {
+      color: white;
+      background-color: #007BFF;
+      padding: 8px 12px;
+      border-radius: 5px;
+      transition: all 0.3s ease;
+    }
+
+    .btn {
+      background-color: #28a745;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      cursor: pointer;
+      font-size: 16px;
+      transition: background-color 0.3s ease;
+    }
+
+    .btn:hover {
+      background-color: #218838;
+    }
+
+New Tags or Concepts I Learned:
+	•	CSS Pseudo-classes: :hover, :active, :visited, :focus
+	•	Button styling with rounded corners and transitions
+	•	transition, border-radius, cursor, text-decoration
+
+⸻
+
+😌 My Reflection:
+
+Today was a lot of fun! Adding hover effects made the webpage feel more alive and interactive. It was amazing to see how a few lines of CSS could improve user experience so much. I now better understand how to make buttons and links stand out and respond to users.
+
+⸻
+
+🎯 Next Day Goal:
+	•	Build a multi-page website using internal linking (<a href="page.html">)
+	•	Learn how to structure a website folder with HTML, CSS, and assets
