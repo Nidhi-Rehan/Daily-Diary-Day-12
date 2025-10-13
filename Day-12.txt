@@ -1,4 +1,4 @@
- Date: 24th July 2025
+ Date: 4 July 2025
 📘 Topic: CSS Styling, Pseudo-classes, and Hover Effects
 ⏰ Duration: 1 Hour
 
@@ -75,4 +75,5 @@ Today was a lot of fun! Adding hover effects made the webpage feel more alive an
 
 🎯 Next Day Goal:
 	•	Build a multi-page website using internal linking (<a href="page.html">)
+
 	•	Learn how to structure a website folder with HTML, CSS, and assets
